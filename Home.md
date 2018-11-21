@@ -25,7 +25,7 @@ Under active development, almost version 1.0.
 
 * Operations Implemented: 272
 * POWER9 Specific cases:   73
-* POWER8 Specific cases:   87
+* POWER8 Specific cases:   78
 * GCC version specific cases:    30
 * Endian Specific cases:   69
 
