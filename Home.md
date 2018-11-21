@@ -23,11 +23,11 @@ So the goal of this project is to provide well crafted implementations of useful
 # Current status
 Under active development, almost version 1.0.
 
-* Operations Implemented: 243
+* Operations Implemented: 272
 * POWER9 Specific cases:   73
-* POWER8 Specific cases:   83
-* GCC version specific cases:    29
-* Endian Specific cases:   51
+* POWER8 Specific cases:   87
+* GCC version specific cases:    30
+* Endian Specific cases:   69
 
 The active documentation can be found here: [POWER Vector Library Manual](https://munroesj52.github.io/)
 and [POWER Vector Library Manual PDF](https://github.com/munroesj52/munroesj52.github.io/blob/master/pveclib.pdf)
