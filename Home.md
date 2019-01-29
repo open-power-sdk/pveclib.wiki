@@ -2,6 +2,8 @@ Welcome to the pveclib wiki!
 
 This is the landing page for the POWER Vector Library (pveclib for short). 
 
+Full source is available from: https://github.com/open-power-sdk/pveclib.git
+
 A library of useful vector functions for POWER. This library fills in the gap between the instructions defined in the POWER Instruction Set Architecture (PowerISA) and higher level library APIs. The intent is to improve the productivity of application developers who need to optimize their applications or dependent libraries for POWER. 
 Rationale
 
