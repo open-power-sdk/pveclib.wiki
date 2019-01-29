@@ -29,6 +29,8 @@ Under active development, almost version 1.0.
 * GCC version specific cases:    33
 * Endian Specific cases:   77
 
+Recent updates for vector integer operations on doubleword and quadword elements.
+
 The active documentation can be found here: [POWER Vector Library Manual](https://munroesj52.github.io/)
 and [POWER Vector Library Manual PDF](https://github.com/munroesj52/munroesj52.github.io/blob/master/pveclib.pdf)
 This is the temporary home until we get to official 1.0.0 release.
