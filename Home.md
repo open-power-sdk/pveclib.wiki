@@ -32,7 +32,7 @@ Under active development, almost version 1.0.
 * Endian Specific cases:   87
 
 Recent updates for vector BCD arithmetic and conversions.
-Also vector quadword divide/modulo by 10**31 and 10**32.
+Also vector quadword divide/modulo by 10<SUP>31</SUP> and 10<SUP>32</SUP>.
 
 The active documentation can be found here: [POWER Vector Library Manual](https://munroesj52.github.io/)
 and [POWER Vector Library Manual PDF](https://github.com/munroesj52/munroesj52.github.io/blob/master/pveclib.pdf)
