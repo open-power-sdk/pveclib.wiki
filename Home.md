@@ -25,13 +25,14 @@ So the goal of this project is to provide well crafted implementations of useful
 # Current status
 Under active development, almost version 1.0.
 
-* Operations Implemented: 295
-* POWER9 Specific cases:   77
-* POWER8 Specific cases:   87
-* GCC version specific cases:    33
-* Endian Specific cases:   77
+* Operations Implemented: 380
+* POWER9 Specific cases:  112
+* POWER8 Specific cases:  112
+* GCC version specific cases:    46
+* Endian Specific cases:   87
 
-Recent updates for vector integer operations on doubleword and quadword elements.
+Recent updates for vector BCD arithmetic and conversions.
+Also vector quadword divide/modulo by 10**31 and 10**32.
 
 The active documentation can be found here: [POWER Vector Library Manual](https://munroesj52.github.io/)
 and [POWER Vector Library Manual PDF](https://github.com/munroesj52/munroesj52.github.io/blob/master/pveclib.pdf)
