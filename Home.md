@@ -26,8 +26,8 @@ So the goal of this project is to provide well crafted implementations of useful
 # Current status
 Under active development, almost version 1.0.
 
-* Operations Implemented: 380
-* POWER9 Specific cases:  112
+* Operations Implemented: 386
+* POWER9 Specific cases:  114
 * POWER8 Specific cases:  112
 * GCC version specific cases:    46
 * Endian Specific cases:   87
