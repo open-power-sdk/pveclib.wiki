@@ -24,7 +24,7 @@ So the goal of this project is to provide well crafted implementations of useful
 * Such implementations should be small enough to inline and allow the compiler opportunity to apply common optimization techniques.
 
 # Current status
-Under active development, almost version 1.0.
+Tagged v1.0.0 for release, Development continues
 
 * Operations Implemented: 386
 * POWER9 Specific cases:  114
