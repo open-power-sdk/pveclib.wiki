@@ -24,16 +24,27 @@ So the goal of this project is to provide well crafted implementations of useful
 * Such implementations should be small enough to inline and allow the compiler opportunity to apply common optimization techniques.
 
 # Current status
-Tagged v1.0.0 for release, Development continues
+Tagged v1.0.3 for release. This version is included as package in Fedora 31.
 
 * Operations Implemented: 386
-* POWER9 Specific cases:  114
+* POWER9 Specific cases:  112
 * POWER8 Specific cases:  112
-* GCC version specific cases:    46
+* GCC version specific cases:    59
 * Endian Specific cases:   87
 
-Recent updates for vector BCD arithmetic and conversions.
+Includes updates for vector BCD arithmetic and conversions.
 Also vector quadword divide/modulo by 10<SUP>31</SUP> and 10<SUP>32</SUP>.
+
+Development continues for v1.0.4.
+
+* Operations Implemented: 414
+* POWER9 Specific cases:  114
+* POWER8 Specific cases:  116
+* GCC version specific cases:    59
+* Endian Specific cases:   130
+
+This version adds run-time libraries for large order multiplies (512x512, 1024x1024, and 2048x2048) with interfaces defined in [vec_int512_ppc.h](https://munroesj52.github.io/vec__int512__ppc_8h.html).
+These library support static linkage to platform specific implementations using platform suffixes (ie vec_mul2048x4048_PWR9) and dynamic linkage with IFUNC platform binding (simply vec_mul2048x4048).
 
 The active documentation can be found here: [POWER Vector Library Manual](https://munroesj52.github.io/)
 and [POWER Vector Library Manual PDF](https://github.com/munroesj52/munroesj52.github.io/blob/master/pveclib.pdf)
