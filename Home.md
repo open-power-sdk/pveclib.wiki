@@ -22,6 +22,7 @@ So the goal of this project is to provide well crafted implementations of useful
 * Provide complete extended arithmetic (carry / extend / multiple high) operations across supported C types. For example add / subtract with carry and extend for int, long, and __int128.
 * Provide higher order functions not provided directly by the PowerISA. For example vector SIMD implementation for ASCII __isalpha, etc. As another example full __int128 implementations of Count Leading Zeros, Population Count, Shift left/right immediate, and integer divide (or multiplicative inverse).
 * Such implementations should be small enough to inline and allow the compiler opportunity to apply common optimization techniques.
+* Larger Implementations should be built into platform specific object archives and dynamic shared objects. Shared objects should use IFUNC resolvers to bind the dynamic symbol to best implementation for the platform [Putting the Library into PVECLIB](https://munroesj52.github.io/index.html#main_libary_issues_0_0)
 
 # Current status
 Tagged v1.0.3 for release. This version is included as package in Fedora 31.
