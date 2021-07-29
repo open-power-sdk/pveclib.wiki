@@ -49,6 +49,19 @@ Tagged v1.0.4 Release.
 This version adds run-time libraries for large order multiplies (512x512, 1024x1024, and 2048x2048) with interfaces defined in [vec_int512_ppc.h](https://munroesj52.github.io/vec__int512__ppc_8h.html).
 These library support static linkage to platform specific implementations using platform suffixes (ie vec_mul2048x4048_PWR9) and dynamic linkage with IFUNC platform binding (simply vec_mul2048x4048).
 
+Work in progress.
+
+* Operations Implemented: 612
+* Runtime library Symbols: 18
+* POWER10 Specific cases:  70
+* POWER9 Specific cases:  171
+* POWER8 Specific cases:  151
+* GCC version specific cases:    188
+* Clang specific cases:    43
+* Endian Specific cases:   136
+
+Updates so far include; New POWER10 instruction support including new quadword operations, Word/Doubleword scatter/gather implementations for float and integer type, Additional _Float128 support for POWER10/9/8.
+
 The active documentation can be found here: [POWER Vector Library Manual HTML](https://munroesj52.github.io/)
 and [POWER Vector Library Manual PDF](https://github.com/munroesj52/munroesj52.github.io/blob/master/pveclib.pdf)
 This is the temporary home until we get to official 1.0.4 documentation
