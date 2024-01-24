@@ -51,14 +51,14 @@ These library support static linkage to platform specific implementations using 
 
 Work in progress.
 
-* Operations Implemented: 612
-* Runtime library Symbols: 18
-* POWER10 Specific cases:  70
-* POWER9 Specific cases:  171
-* POWER8 Specific cases:  151
-* GCC version specific cases:    188
+* Operations Implemented: 667
+* Runtime library Symbols: 23
+* POWER10 Specific cases:  93
+* POWER9 Specific cases:  191
+* POWER8 Specific cases:  173
+* GCC version specific cases:    284
 * Clang specific cases:    43
-* Endian Specific cases:   136
+* Endian Specific cases:   146
 
 Updates so far include; New POWER10 instruction support including new quadword operations, Word/Doubleword scatter/gather implementations for float and integer type, Additional _Float128 support for POWER10/9/8.
 
